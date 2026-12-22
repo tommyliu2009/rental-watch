@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web10.subsidyking.tw/sitemap.xml

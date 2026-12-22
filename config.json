@@ -1,0 +1,53 @@
+{
+  "site_title": "租屋觀測網",
+  "site_subtitle": "高雄市鳥松區｜20,000 元以下透天住辦即時觀測",
+  "domain": "web10.subsidyking.tw",
+  "ga_id": "G-7374EDFKBH",
+  "maintainer": "仁禾管理顧問",
+  "contact_email": "tommyliu2009@gmail.com",
+  "contact_line": "https://line.me/ti/p/~tommyliu2009",
+  "criteria": {
+    "max_rent": 20000,
+    "property_types": [
+      "透天厝",
+      "整棟透天",
+      "住辦透天",
+      "店住透天",
+      "平房"
+    ],
+    "use_case": "一樓做辦公室、樓上當居住",
+    "office_living_keywords": [
+      "整棟",
+      "透天",
+      "別墅",
+      "店住",
+      "住辦",
+      "透店",
+      "店面",
+      "可登記",
+      "可營登",
+      "可設籍",
+      "可報稅",
+      "公司",
+      "辦公",
+      "車位",
+      "車庫",
+      "騎樓",
+      "面寬",
+      "三角窗",
+      "1F",
+      "一樓"
+    ]
+  },
+  "watched_regions": [
+    {
+      "id": "kaohsiung-niaosong",
+      "city": "高雄市",
+      "district": "鳥松區",
+      "zip": "833",
+      "591_regionid": 17,
+      "591_sectionid": 271,
+      "default": true
+    }
+  ]
+}
