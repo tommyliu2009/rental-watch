@@ -38,7 +38,7 @@ def generate_html(data):
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>租屋觀測網｜高雄市鳥松區 20,000 元以下透天住辦觀測</title>
-  <meta name="description" content="追蹤 591 與台灣各公開租屋平台，即時觀測高雄市鳥松區 20,000 元以下透天厝與一樓辦公、樓上居住之住辦租件行情。維護：仁禾管理顧問。" />
+  <meta name="description" content="追蹤 591 與台灣各公開租屋平台，即時觀測高雄市鳥松區 20,000 元以下透天厝與一樓辦公、樓上居住之住辦租件行情。維護：仁禾資訊管理。" />
   <link rel="canonical" href="https://{domain}/" />
   <meta property="og:title" content="租屋觀測網｜高雄市鳥松區透天住辦即時觀測" />
   <meta property="og:description" content="整合 591、好房網、信義、永慶、5168、租租通等公開租屋平台，追蹤高雄市鳥松區 20,000 元以下透天厝與住辦行情。" />
@@ -194,7 +194,7 @@ def generate_html(data):
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>租屋觀測網</strong>｜維護：仁禾管理顧問｜所有物件資料與價格以原租屋平台最新公告為準。
+        <strong>租屋觀測網</strong>｜維護：仁禾資訊管理｜所有物件資料與價格以原租屋平台最新公告為準。
       </div>
       <div>
         聯絡信箱：<a href="mailto:{cfg['contact_email']}">{cfg['contact_email']}</a> ｜
@@ -237,7 +237,7 @@ def main():
         f"""# 租屋觀測網（https://{domain}/）
 > 追蹤 591 與台灣各公開租屋平台，即時觀測高雄市鳥松區 20,000 元以下透天厝（一樓辦公、樓上居住）與住辦行情。
 
-- 維護：仁禾管理顧問
+- 維護：仁禾資訊管理
 - 聯絡信箱：tommyliu2009@gmail.com
 - LINE：https://line.me/ti/p/~tommyliu2009
 - 最後更新：{data['updated_at_taipei']}
